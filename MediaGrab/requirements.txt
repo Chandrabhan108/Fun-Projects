@@ -1,0 +1,6 @@
+yt-dlp[default]
+gallery-dl
+pywebview>=5
+pillow
+static-ffmpeg
+deno

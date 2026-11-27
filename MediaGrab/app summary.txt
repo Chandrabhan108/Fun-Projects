@@ -1,0 +1,33 @@
+MediaGrab is built and runs. Open it with D:\Projects\MediaGrab\dist\MediaGrab\MediaGrab.exe. It's a standalone app that doesn't need Python, so you can copy the whole dist\MediaGrab folder (337 MB, mostly ffmpeg and Deno, which handle conversion and YouTube) anywhere. If you run it from source instead, run.bat works too.
+
+What I tested:
+- YouTube: video at 720p and 1080p, MP3, and Shorts all downloaded and converted correctly.
+- Images: downloading a photo and converting it to PNG or JPG works.
+- Multiple downloads: four ran at once.
+- Pause and resume: a paused download picks up where it stopped, and cancel cleans up its partial files.
+- The .exe: downloads work inside it, and unfinished downloads resume when you reopen the app.
+
+Not tested: I didn't have real Instagram, TikTok or Facebook links, so those are untested. My Instagram test used a made-up link and failed as expected, and the error message told me to use a login.
+
+How your list maps to the app:
+1. Simple UI: one box for links, a format picker and a Download button. The style is restrained (graphite or light theme with one lime accent) and the download list is in tight rows rather than floating cards.
+2. Formats: Auto, MP4 from 360p to 4K, MKV, WEBM, MP3 at 320/192/128 kbps with cover art, M4A, OPUS, FLAC, WAV, images as original/JPG/PNG, and thumbnails.
+3. Multiple downloads: paste several links, or turn on "Grab links I copy automatically". Up to 10 run at the same time.
+4. Speed shown: each row shows live speed, size, % done and time left, and the bottom bar shows total speed.
+5. No speed limit: nothing caps speed. Each file uses several connections at once (8 by default, up to 32 in Settings).
+6. Refresh button (F5): restarts stuck downloads, resets the download engine and clears its cache without losing your list. There's also a full "Restart app" in Settings.
+7. Works like real software:
+   - Your download list survives closing the app, and unfinished downloads resume.
+   - Files are sorted into folders by site.
+   - Pause, resume, retry and cancel on each download.
+   - Failures show a plain-language reason.
+   - Dark and light themes.
+   - A sound plays when the whole list is done.
+   - Settings → Update engines (when running from source; for the .exe, rerun build.bat).
+
+Things you should know:
+- Instagram stories and private posts need your login. In Settings → Logged-in content, pick the browser you're logged into; Firefox works best. Chrome and Edge often block this, so use a cookies.txt export with those.
+- YouTube waits about 10–15 seconds before each download starts. YouTube now makes every downloader solve a JavaScript puzzle, and on your PC that step is slow. Once a download starts it goes at full speed.
+- Sites change often. When one stops working, update the engines.
+
+README.md covers all of this. Only download content you have the right to save.
