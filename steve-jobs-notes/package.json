@@ -1,0 +1,24 @@
+{
+  "name": "steve-jobs-notes",
+  "version": "1.0.0",
+  "description": "Steve Jobs' Notes — Minimalist 3-target daily to-do & mini note taker desktop widget inspired by mohanx.in",
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "node scripts/launch.js",
+    "start:attached": "electron .",
+    "test": "node tests/store.test.js"
+  },
+  "keywords": [
+    "widget",
+    "todo",
+    "notes",
+    "desktop",
+    "electron",
+    "productivity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^35.1.5"
+  }
+}
